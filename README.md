@@ -16,7 +16,8 @@ Boolean Functions
 
 ## Design / RTL Program
 
-```module mux2to1 (
+// gedit mux_demux.v
+module mux2to1 (
     input  wire A,      // input line 0
     input  wire B,      // input line 1
     input  wire S,      // select line
@@ -35,8 +36,10 @@ module demux1to2 (
     assign Y1 = S & D;
 endmodule
 
+
 ## **Testbench Program
 
+// gedit tb4.v
 module tb4;
     reg  A, B, S, D;
     wire Y;
